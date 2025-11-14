@@ -1,0 +1,295 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Eco Travel</title>
+    <meta
+      name="description"
+      content="Экотуристическое агентство Aurora Eco Travel — авторские поездки, устойчивые маршруты, осознанные путешествия."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Пропустить к основному содержимому</a>
+
+    <!-- <header> выделяет шапку сайта и упрощает восприятие структуры для скринридеров -->
+    <header class="site-header" id="top">
+      <div class="container header__inner">
+        <a class="logo" href="#top" aria-label="Aurora Eco Travel">
+          <span class="logo__icon" aria-hidden="true">▲</span>
+          <span class="logo__text">Aurora Eco Travel</span>
+        </a>
+        <!-- <nav> явно сообщает, что внутри находится основное меню -->
+        <nav class="main-nav" aria-label="Главная навигация">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="#destinations">Маршруты</a></li>
+            <li><a class="nav__link" href="#concept">Подход</a></li>
+            <li><a class="nav__link" href="#stories">Отзывы</a></li>
+            <li><a class="nav__link" href="#journal">Журнал</a></li>
+            <li><a class="nav__link" href="#contact">Контакты</a></li>
+          </ul>
+        </nav>
+        <button class="ghost-btn" type="button">Забронировать</button>
+      </div>
+    </header>
+
+    <!-- <main> группирует контент, который описывает основную тему страницы -->
+    <main id="main">
+      <!-- Каждая смысловая зона выделена в <section>, чтобы читатели и ассистивные технологии могли быстро перемещаться между блоками -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="eyebrow">Экологичные путешествия нового поколения</p>
+            <h1 id="hero-title">Откройте незаметные маршруты Скандинавии и Камчатки</h1>
+            <p class="hero__lead">
+              Мы проектируем небольшие экспедиции, в которых сочетаются локальная культура,
+              устойчивый транспорт и поддержка природных парков.
+            </p>
+            <div class="hero__cta">
+              <a class="primary-btn" href="#destinations">Выбрать маршрут</a>
+              <button class="text-btn" type="button">Смотреть расписание</button>
+            </div>
+            <dl class="hero-stats" aria-label="Ключевые показатели">
+              <div>
+                <dt>58</dt>
+                <dd>маршрутов, подтвержденных гидами</dd>
+              </div>
+              <div>
+                <dt>91%</dt>
+                <dd>туристов возвращаются за новым опытом</dd>
+              </div>
+              <div>
+                <dt>12 кг</dt>
+                <dd>CO₂ компенсируем за каждого путешественника</dd>
+              </div>
+            </dl>
+          </div>
+          <figure class="hero__media">
+            <img
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+              alt="Путешественники на вершине горы"
+              loading="lazy"
+            />
+            <figcaption>Маршрут «Полярное сияние» — топ продаж 2025 года</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="concept" id="concept" aria-labelledby="concept-title">
+        <div class="container">
+          <p class="eyebrow">Почему Aurora</p>
+          <h2 id="concept-title">Продуманная концепция устойчивого отдыха</h2>
+          <div class="concept__grid">
+            <article class="concept-card">
+              <h3>Гид-натуралист в каждой группе</h3>
+              <p>Маршруты готовят специалисты по экологии, чтобы нагрузка на среду была минимальной.</p>
+            </article>
+            <article class="concept-card">
+              <h3>Локальная экономика</h3>
+              <p>Сотрудничаем с небольшими отелями и фермерскими хозяйствами, поддерживая регион.</p>
+            </article>
+            <article class="concept-card">
+              <h3>Технологии мониторинга</h3>
+              <p>Используем спутниковые данные и датчики на тропах, чтобы избегать перегруженных мест.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="destinations" id="destinations" aria-labelledby="destinations-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Маршруты сезона</p>
+              <h2 id="destinations-title">Выберите свой темп исследователя</h2>
+            </div>
+            <a class="text-link" href="#">Смотреть все направления</a>
+          </div>
+          <div class="card-grid">
+            <article class="tour-card">
+              <div class="tour-card__badge">7 дней</div>
+              <h3>Холодное сияние Лофотен</h3>
+              <p>Северные деревни, каякинг в фьордах и мастер-классы по фотографии.</p>
+              <ul>
+                <li>Группы до 8 человек</li>
+                <li>Размещение в эко-лоджах</li>
+                <li>Компенсация выбросов включена</li>
+              </ul>
+              <button class="secondary-btn" type="button">Забронировать</button>
+            </article>
+            <article class="tour-card">
+              <div class="tour-card__badge">10 дней</div>
+              <h3>Вулканические долины Камчатки</h3>
+              <p>Треккинг по Долине Гейзеров и вертолётное наблюдение за медведями.</p>
+              <ul>
+                <li>Лицензированные проводники</li>
+                <li>Персональный фотоотчёт</li>
+                <li>Включены мастер-классы по выживанию</li>
+              </ul>
+              <button class="secondary-btn" type="button">Забронировать</button>
+            </article>
+            <article class="tour-card">
+              <div class="tour-card__badge">5 дней</div>
+              <h3>Электро-сафари по Исландии</h3>
+              <p>Поездка на электробусах между геотермальными местами и ледниками.</p>
+              <ul>
+                <li>Гибкий формат</li>
+                <li>Встречи с локальными активистами</li>
+                <li>Кулинарные мастер-классы</li>
+              </ul>
+              <button class="secondary-btn" type="button">Забронировать</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="journal" id="journal" aria-labelledby="journal-title">
+        <div class="container journal__layout">
+          <div>
+            <p class="eyebrow">Полевой журнал</p>
+            <h2 id="journal-title">Истории, советы и гиды от наших экспертов</h2>
+            <p>
+              Анализируем маршруты, подсказываем, как собирать капсульный багаж и делимся
+              подборками независимых отелей.
+            </p>
+            <a class="primary-btn hollow" href="#">Подписаться</a>
+          </div>
+          <!-- <article> используется для самодостаточных записей блога -->
+          <div class="journal__feed">
+            <article class="journal-card">
+              <p class="journal-card__tag">Гид</p>
+              <h3>Как проверить устойчивость отеля за 5 минут</h3>
+              <p>Чек-лист по энергопотреблению, воде и локальным поставщикам.</p>
+              <time datetime="2025-02-18">18.02.2025</time>
+            </article>
+            <article class="journal-card">
+              <p class="journal-card__tag">Маршрут</p>
+              <h3>Три дня в Нарвике без автомобиля</h3>
+              <p>Показываем, как строим расписание на общественном транспорте.</p>
+              <time datetime="2025-03-01">01.03.2025</time>
+            </article>
+            <article class="journal-card">
+              <p class="journal-card__tag">Практика</p>
+              <h3>Сборка тревел-аптечки и правила Leave No Trace</h3>
+              <p>Обновлённая памятка с сезонными корректировками.</p>
+              <time datetime="2025-03-11">11.03.2025</time>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="stories" id="stories" aria-labelledby="stories-title">
+        <div class="container">
+          <p class="eyebrow">Отзывы участников</p>
+          <h2 id="stories-title">Опыт, после которого хочется возвращаться</h2>
+          <div class="stories__grid">
+            <article class="story-card">
+              <header>
+                <h3>Полина, дизайнер</h3>
+                <p>Маршрут «Полярный код»</p>
+              </header>
+              <p>
+                «Команда настроила весь быт и темп путешествия под наш ритм. Влюбилась в формат
+                “два дня — одна история” и лекции гидов на тропе».
+              </p>
+            </article>
+            <article class="story-card">
+              <header>
+                <h3>Даниил, инженер</h3>
+                <p>Маршрут «Тихий вулкан»</p>
+              </header>
+              <p>
+                «Спасибо за точные брифы перед поездкой и поддержку кураторов. Мы впервые
+                почувствовали, что путешествуем без следа».
+              </p>
+            </article>
+            <article class="story-card">
+              <header>
+                <h3>Арина, фотограф</h3>
+                <p>Маршрут «Лофотенский свет»</p>
+              </header>
+              <p>
+                «Идеальное сочетание работы и отдыха. Сняла серию, которая победила на конкурсе».
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact__grid">
+          <div>
+            <p class="eyebrow">Обратная связь</p>
+            <h2 id="contact-title">Поможем собрать маршрут под ваш запрос</h2>
+            <p>Ответим в течение рабочего дня и предложим 2–3 сценария поездки.</p>
+            <!-- <aside> уместен для дополнительной информации, не прерывающей основной поток -->
+            <aside class="contact__note">
+              <p>Также можно написать в Telegram @aurora_travel или позвонить +7 (495) 555-12-17.</p>
+            </aside>
+          </div>
+          <form class="contact-form" aria-label="Форма подбора тура">
+            <label>
+              Имя
+              <input type="text" name="name" placeholder="Александр" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Формат путешествия
+              <select name="format">
+                <option value="calm">Размеренно</option>
+                <option value="active">Активно</option>
+                <option value="mixed">Смешанный</option>
+              </select>
+            </label>
+            <label>
+              Сообщение
+              <textarea name="message" rows="4" placeholder="Мне интересно сочетание сплава и гастрономии..."></textarea>
+            </label>
+            <button class="primary-btn" type="submit">Отправить заявку</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- <footer> завершает документ и содержит сводную информацию -->
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div>
+          <a class="logo" href="#top" aria-label="Aurora Eco Travel">
+            <span class="logo__icon" aria-hidden="true">▲</span>
+            <span class="logo__text">Aurora Eco Travel</span>
+          </a>
+          <p>Экспедиции с заботой о природе и людях.</p>
+        </div>
+        <div>
+          <p class="eyebrow">Навигация</p>
+          <ul class="footer-nav">
+            <li><a href="#destinations">Маршруты</a></li>
+            <li><a href="#concept">Подход</a></li>
+            <li><a href="#stories">Отзывы</a></li>
+            <li><a href="#contact">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Подпишитесь</p>
+          <form class="footer-form">
+            <label class="visually-hidden" for="newsletter-email">Email</label>
+            <input id="newsletter-email" type="email" placeholder="Email" required />
+            <button class="secondary-btn" type="submit">OK</button>
+          </form>
+        </div>
+      </div>
+      <p class="footer__legal">© 2025 Aurora Eco Travel — Все права защищены.</p>
+    </footer>
+  </body>
+</html>
